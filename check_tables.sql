@@ -1,0 +1,11 @@
+USE real_estate_db;
+SHOW TABLES;
+DESC tenant;
+DESC property;
+DESC contractor;
+DESC staff_member;
+DESC lease;
+DESC ejari_certificate;
+DESC payment;
+DESC maintenance_request;
+DESC property_contractor;
