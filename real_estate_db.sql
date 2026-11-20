@@ -1,4 +1,4 @@
-tenant-- Real Estate Property Management Database
+
 
 CREATE DATABASE real_estate_db;
 USE real_estate_db;
